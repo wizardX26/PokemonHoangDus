@@ -6,27 +6,173 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		811E0F0A2FA2149500E22384 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 811E0F092FA2149500E22384 /* Kingfisher */; };
+		811E0F0C2FA2168600E22384 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 811E0F0B2FA2168600E22384 /* APIClient.swift */; };
+		816DF00E2FA1DCD700869097 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DEFEF2FA1DC9C00869097 /* WidgetKit.framework */; };
+		816DF00F2FA1DCD700869097 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DEFF12FA1DC9C00869097 /* SwiftUI.framework */; };
+		816DF0202FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 816DF00D2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		816DF02A2FA1DCF200869097 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DEFEF2FA1DC9C00869097 /* WidgetKit.framework */; };
+		816DF02B2FA1DCF200869097 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DEFF12FA1DC9C00869097 /* SwiftUI.framework */; };
+		816DF03C2FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 816DF0292FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		816DF0472FA1DD0D00869097 /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DF0462FA1DD0D00869097 /* Intents.framework */; };
+		816DF0522FA1DD0D00869097 /* IntentsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 816DF0512FA1DD0D00869097 /* IntentsUI.framework */; };
+		816DF05C2FA1DD0D00869097 /* IntentExtensionUI.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 816DF0502FA1DD0D00869097 /* IntentExtensionUI.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		816DF05F2FA1DD0D00869097 /* IntentExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 816DF0452FA1DD0D00869097 /* IntentExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		816DF0852FA1E07B00869097 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF0832FA1E07B00869097 /* ViewController.swift */; };
+		816DF0862FA1E07B00869097 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF07B2FA1E07B00869097 /* AppDelegate.swift */; };
+		816DF0872FA1E07B00869097 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 816DF0812FA1E07B00869097 /* Main.storyboard */; };
+		816DF0882FA1E07B00869097 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 816DF07F2FA1E07B00869097 /* LaunchScreen.storyboard */; };
+		816DF08A2FA1E07B00869097 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 816DF07C2FA1E07B00869097 /* Assets.xcassets */; };
+		816DF08E2FA1E3E900869097 /* PokemonItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF08D2FA1E3E900869097 /* PokemonItemView.swift */; };
+		816DF0902FA1E3F200869097 /* PokemonItemView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 816DF08F2FA1E3F200869097 /* PokemonItemView.xib */; };
+		816DF0942FA1EF7600869097 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF0932FA1EF7600869097 /* Model.swift */; };
+		816DF0972FA2087B00869097 /* PokemonItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF0962FA2087B00869097 /* PokemonItemCell.swift */; };
+		816DF0992FA2095F00869097 /* ListItemViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816DF0982FA2095F00869097 /* ListItemViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		816DF01E2FA1DCD700869097 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816DEFC92FA1DAB200869097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816DF00C2FA1DCD700869097;
+			remoteInfo = ChoosePokemonWidgetExtensionExtension;
+		};
+		816DF03A2FA1DCF200869097 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816DEFC92FA1DAB200869097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816DF0282FA1DCF200869097;
+			remoteInfo = DailyPokemonWidgetExtensionExtension;
+		};
+		816DF05A2FA1DD0D00869097 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816DEFC92FA1DAB200869097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816DF04F2FA1DD0D00869097;
+			remoteInfo = IntentExtensionUI;
+		};
+		816DF05D2FA1DD0D00869097 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816DEFC92FA1DAB200869097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816DF0442FA1DD0D00869097;
+			remoteInfo = IntentExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		816DF0082FA1DC9C00869097 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				816DF05F2FA1DD0D00869097 /* IntentExtension.appex in Embed Foundation Extensions */,
+				816DF03C2FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex in Embed Foundation Extensions */,
+				816DF0202FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex in Embed Foundation Extensions */,
+				816DF05C2FA1DD0D00869097 /* IntentExtensionUI.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		811E0F0B2FA2168600E22384 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 		816DEFD12FA1DAB200869097 /* PikachuHoangDus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PikachuHoangDus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DEFEF2FA1DC9C00869097 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		816DEFF12FA1DC9C00869097 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		816DF00D2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ChoosePokemonWidgetExtensionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DF0292FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DailyPokemonWidgetExtensionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DF0452FA1DD0D00869097 /* IntentExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = IntentExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DF0462FA1DD0D00869097 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
+		816DF0502FA1DD0D00869097 /* IntentExtensionUI.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = IntentExtensionUI.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DF0512FA1DD0D00869097 /* IntentsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IntentsUI.framework; path = System/Library/Frameworks/IntentsUI.framework; sourceTree = SDKROOT; };
+		816DF0762FA1DDA900869097 /* ChoosePokemonWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ChoosePokemonWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+		816DF0772FA1DDAE00869097 /* DailyPokemonWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DailyPokemonWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+		816DF07B2FA1E07B00869097 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		816DF07C2FA1E07B00869097 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		816DF07D2FA1E07B00869097 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		816DF07E2FA1E07B00869097 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		816DF0802FA1E07B00869097 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		816DF0822FA1E07B00869097 /* PikachuHoangDus.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PikachuHoangDus.entitlements; sourceTree = "<group>"; };
+		816DF0832FA1E07B00869097 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		816DF08D2FA1E3E900869097 /* PokemonItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonItemView.swift; sourceTree = "<group>"; };
+		816DF08F2FA1E3F200869097 /* PokemonItemView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PokemonItemView.xib; sourceTree = "<group>"; };
+		816DF0932FA1EF7600869097 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		816DF0962FA2087B00869097 /* PokemonItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonItemCell.swift; sourceTree = "<group>"; };
+		816DF0982FA2095F00869097 /* ListItemViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListItemViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		816DEFE32FA1DAB300869097 /* Exceptions for "PikachuHoangDus" folder in "PikachuHoangDus" target */ = {
+		816DF0242FA1DCD700869097 /* Exceptions for "ChoosePokemonWidgetExtension" folder in "ChoosePokemonWidgetExtensionExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 816DEFD02FA1DAB200869097 /* PikachuHoangDus */;
+			target = 816DF00C2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension */;
+		};
+		816DF0402FA1DCF200869097 /* Exceptions for "DailyPokemonWidgetExtension" folder in "DailyPokemonWidgetExtensionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 816DF0282FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension */;
+		};
+		816DF0632FA1DD0D00869097 /* Exceptions for "IntentExtensionUI" folder in "IntentExtensionUI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 816DF04F2FA1DD0D00869097 /* IntentExtensionUI */;
+		};
+		816DF0672FA1DD0D00869097 /* Exceptions for "IntentExtension" folder in "IntentExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 816DF0442FA1DD0D00869097 /* IntentExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		816DEFD32FA1DAB200869097 /* PikachuHoangDus */ = {
+		816DEFF32FA1DC9C00869097 /* IntentExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IntentExtension;
+			sourceTree = "<group>";
+		};
+		816DF0102FA1DCD700869097 /* ChoosePokemonWidgetExtension */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				816DEFE32FA1DAB300869097 /* Exceptions for "PikachuHoangDus" folder in "PikachuHoangDus" target */,
+				816DF0242FA1DCD700869097 /* Exceptions for "ChoosePokemonWidgetExtension" folder in "ChoosePokemonWidgetExtensionExtension" target */,
 			);
-			path = PikachuHoangDus;
+			path = ChoosePokemonWidgetExtension;
+			sourceTree = "<group>";
+		};
+		816DF02C2FA1DCF200869097 /* DailyPokemonWidgetExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				816DF0402FA1DCF200869097 /* Exceptions for "DailyPokemonWidgetExtension" folder in "DailyPokemonWidgetExtensionExtension" target */,
+			);
+			path = DailyPokemonWidgetExtension;
+			sourceTree = "<group>";
+		};
+		816DF0482FA1DD0D00869097 /* IntentExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				816DF0672FA1DD0D00869097 /* Exceptions for "IntentExtension" folder in "IntentExtension" target */,
+			);
+			path = IntentExtension;
+			sourceTree = "<group>";
+		};
+		816DF0532FA1DD0D00869097 /* IntentExtensionUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				816DF0632FA1DD0D00869097 /* Exceptions for "IntentExtensionUI" folder in "IntentExtensionUI" target */,
+			);
+			path = IntentExtensionUI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -36,6 +182,41 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				811E0F0A2FA2149500E22384 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF00A2FA1DCD700869097 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DF00F2FA1DCD700869097 /* SwiftUI.framework in Frameworks */,
+				816DF00E2FA1DCD700869097 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0262FA1DCF200869097 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DF02B2FA1DCF200869097 /* SwiftUI.framework in Frameworks */,
+				816DF02A2FA1DCF200869097 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0422FA1DD0D00869097 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DF0472FA1DD0D00869097 /* Intents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF04D2FA1DD0D00869097 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DF0522FA1DD0D00869097 /* IntentsUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,7 +226,15 @@
 		816DEFC82FA1DAB200869097 = {
 			isa = PBXGroup;
 			children = (
-				816DEFD32FA1DAB200869097 /* PikachuHoangDus */,
+				816DF0842FA1E07B00869097 /* PikachuHoangDus */,
+				816DF0772FA1DDAE00869097 /* DailyPokemonWidgetExtensionExtension.entitlements */,
+				816DF0762FA1DDA900869097 /* ChoosePokemonWidgetExtensionExtension.entitlements */,
+				816DEFF32FA1DC9C00869097 /* IntentExtension */,
+				816DF0102FA1DCD700869097 /* ChoosePokemonWidgetExtension */,
+				816DF02C2FA1DCF200869097 /* DailyPokemonWidgetExtension */,
+				816DF0482FA1DD0D00869097 /* IntentExtension */,
+				816DF0532FA1DD0D00869097 /* IntentExtensionUI */,
+				816DEFEE2FA1DC9C00869097 /* Frameworks */,
 				816DEFD22FA1DAB200869097 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,8 +243,75 @@
 			isa = PBXGroup;
 			children = (
 				816DEFD12FA1DAB200869097 /* PikachuHoangDus.app */,
+				816DF00D2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex */,
+				816DF0292FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex */,
+				816DF0452FA1DD0D00869097 /* IntentExtension.appex */,
+				816DF0502FA1DD0D00869097 /* IntentExtensionUI.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		816DEFEE2FA1DC9C00869097 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				816DEFEF2FA1DC9C00869097 /* WidgetKit.framework */,
+				816DEFF12FA1DC9C00869097 /* SwiftUI.framework */,
+				816DF0462FA1DD0D00869097 /* Intents.framework */,
+				816DF0512FA1DD0D00869097 /* IntentsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		816DF0842FA1E07B00869097 /* PikachuHoangDus */ = {
+			isa = PBXGroup;
+			children = (
+				816DF0822FA1E07B00869097 /* PikachuHoangDus.entitlements */,
+				816DF07B2FA1E07B00869097 /* AppDelegate.swift */,
+				816DF0832FA1E07B00869097 /* ViewController.swift */,
+				816DF0932FA1EF7600869097 /* Model.swift */,
+				811E0F0B2FA2168600E22384 /* APIClient.swift */,
+				816DF0952FA2086300869097 /* ListItem */,
+				816DF0922FA1EF6600869097 /* Common */,
+				816DF0912FA1EF5A00869097 /* Search */,
+				816DF07F2FA1E07B00869097 /* LaunchScreen.storyboard */,
+				816DF0812FA1E07B00869097 /* Main.storyboard */,
+				816DF07C2FA1E07B00869097 /* Assets.xcassets */,
+				816DF07D2FA1E07B00869097 /* Info.plist */,
+			);
+			path = PikachuHoangDus;
+			sourceTree = "<group>";
+		};
+		816DF0912FA1EF5A00869097 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		816DF0922FA1EF6600869097 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				816DF08D2FA1E3E900869097 /* PokemonItemView.swift */,
+				816DF08F2FA1E3F200869097 /* PokemonItemView.xib */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		816DF0952FA2086300869097 /* ListItem */ = {
+			isa = PBXGroup;
+			children = (
+				816DF1162FA20B7E00869097 /* View */,
+				816DF0982FA2095F00869097 /* ListItemViewController.swift */,
+			);
+			path = ListItem;
+			sourceTree = "<group>";
+		};
+		816DF1162FA20B7E00869097 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				816DF0962FA2087B00869097 /* PokemonItemCell.swift */,
+			);
+			path = View;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -68,20 +324,111 @@
 				816DEFCD2FA1DAB200869097 /* Sources */,
 				816DEFCE2FA1DAB200869097 /* Frameworks */,
 				816DEFCF2FA1DAB200869097 /* Resources */,
+				816DF0082FA1DC9C00869097 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				816DF01F2FA1DCD700869097 /* PBXTargetDependency */,
+				816DF03B2FA1DCF200869097 /* PBXTargetDependency */,
+				816DF05B2FA1DD0D00869097 /* PBXTargetDependency */,
+				816DF05E2FA1DD0D00869097 /* PBXTargetDependency */,
+			);
+			name = PikachuHoangDus;
+			packageProductDependencies = (
+				811E0F092FA2149500E22384 /* Kingfisher */,
+			);
+			productName = PikachuHoangDus;
+			productReference = 816DEFD12FA1DAB200869097 /* PikachuHoangDus.app */;
+			productType = "com.apple.product-type.application";
+		};
+		816DF00C2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816DF0212FA1DCD700869097 /* Build configuration list for PBXNativeTarget "ChoosePokemonWidgetExtensionExtension" */;
+			buildPhases = (
+				816DF0092FA1DCD700869097 /* Sources */,
+				816DF00A2FA1DCD700869097 /* Frameworks */,
+				816DF00B2FA1DCD700869097 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				816DEFD32FA1DAB200869097 /* PikachuHoangDus */,
+				816DF0102FA1DCD700869097 /* ChoosePokemonWidgetExtension */,
 			);
-			name = PikachuHoangDus;
+			name = ChoosePokemonWidgetExtensionExtension;
 			packageProductDependencies = (
 			);
-			productName = PikachuHoangDus;
-			productReference = 816DEFD12FA1DAB200869097 /* PikachuHoangDus.app */;
-			productType = "com.apple.product-type.application";
+			productName = ChoosePokemonWidgetExtensionExtension;
+			productReference = 816DF00D2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		816DF0282FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816DF03D2FA1DCF200869097 /* Build configuration list for PBXNativeTarget "DailyPokemonWidgetExtensionExtension" */;
+			buildPhases = (
+				816DF0252FA1DCF200869097 /* Sources */,
+				816DF0262FA1DCF200869097 /* Frameworks */,
+				816DF0272FA1DCF200869097 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				816DF02C2FA1DCF200869097 /* DailyPokemonWidgetExtension */,
+			);
+			name = DailyPokemonWidgetExtensionExtension;
+			packageProductDependencies = (
+			);
+			productName = DailyPokemonWidgetExtensionExtension;
+			productReference = 816DF0292FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		816DF0442FA1DD0D00869097 /* IntentExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816DF0642FA1DD0D00869097 /* Build configuration list for PBXNativeTarget "IntentExtension" */;
+			buildPhases = (
+				816DF0412FA1DD0D00869097 /* Sources */,
+				816DF0422FA1DD0D00869097 /* Frameworks */,
+				816DF0432FA1DD0D00869097 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				816DF0482FA1DD0D00869097 /* IntentExtension */,
+			);
+			name = IntentExtension;
+			packageProductDependencies = (
+			);
+			productName = IntentExtension;
+			productReference = 816DF0452FA1DD0D00869097 /* IntentExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		816DF04F2FA1DD0D00869097 /* IntentExtensionUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816DF0602FA1DD0D00869097 /* Build configuration list for PBXNativeTarget "IntentExtensionUI" */;
+			buildPhases = (
+				816DF04C2FA1DD0D00869097 /* Sources */,
+				816DF04D2FA1DD0D00869097 /* Frameworks */,
+				816DF04E2FA1DD0D00869097 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				816DF0532FA1DD0D00869097 /* IntentExtensionUI */,
+			);
+			name = IntentExtensionUI;
+			packageProductDependencies = (
+			);
+			productName = IntentExtensionUI;
+			productReference = 816DF0502FA1DD0D00869097 /* IntentExtensionUI.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -96,6 +443,18 @@
 					816DEFD02FA1DAB200869097 = {
 						CreatedOnToolsVersion = 26.3;
 					};
+					816DF00C2FA1DCD700869097 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					816DF0282FA1DCF200869097 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					816DF0442FA1DD0D00869097 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					816DF04F2FA1DD0D00869097 = {
+						CreatedOnToolsVersion = 26.3;
+					};
 				};
 			};
 			buildConfigurationList = 816DEFCC2FA1DAB200869097 /* Build configuration list for PBXProject "PikachuHoangDus" */;
@@ -107,18 +466,57 @@
 			);
 			mainGroup = 816DEFC82FA1DAB200869097;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				811E0F082FA2149500E22384 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 816DEFD22FA1DAB200869097 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				816DEFD02FA1DAB200869097 /* PikachuHoangDus */,
+				816DF00C2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension */,
+				816DF0282FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension */,
+				816DF0442FA1DD0D00869097 /* IntentExtension */,
+				816DF04F2FA1DD0D00869097 /* IntentExtensionUI */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		816DEFCF2FA1DAB200869097 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DF0872FA1E07B00869097 /* Main.storyboard in Resources */,
+				816DF0882FA1E07B00869097 /* LaunchScreen.storyboard in Resources */,
+				816DF08A2FA1E07B00869097 /* Assets.xcassets in Resources */,
+				816DF0902FA1E3F200869097 /* PokemonItemView.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF00B2FA1DCD700869097 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0272FA1DCF200869097 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0432FA1DD0D00869097 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF04E2FA1DD0D00869097 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -132,10 +530,87 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				816DF0942FA1EF7600869097 /* Model.swift in Sources */,
+				811E0F0C2FA2168600E22384 /* APIClient.swift in Sources */,
+				816DF0992FA2095F00869097 /* ListItemViewController.swift in Sources */,
+				816DF0852FA1E07B00869097 /* ViewController.swift in Sources */,
+				816DF0972FA2087B00869097 /* PokemonItemCell.swift in Sources */,
+				816DF08E2FA1E3E900869097 /* PokemonItemView.swift in Sources */,
+				816DF0862FA1E07B00869097 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0092FA1DCD700869097 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0252FA1DCF200869097 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF0412FA1DD0D00869097 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816DF04C2FA1DD0D00869097 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		816DF01F2FA1DCD700869097 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816DF00C2FA1DCD700869097 /* ChoosePokemonWidgetExtensionExtension */;
+			targetProxy = 816DF01E2FA1DCD700869097 /* PBXContainerItemProxy */;
+		};
+		816DF03B2FA1DCF200869097 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816DF0282FA1DCF200869097 /* DailyPokemonWidgetExtensionExtension */;
+			targetProxy = 816DF03A2FA1DCF200869097 /* PBXContainerItemProxy */;
+		};
+		816DF05B2FA1DD0D00869097 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816DF04F2FA1DD0D00869097 /* IntentExtensionUI */;
+			targetProxy = 816DF05A2FA1DD0D00869097 /* PBXContainerItemProxy */;
+		};
+		816DF05E2FA1DD0D00869097 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816DF0442FA1DD0D00869097 /* IntentExtension */;
+			targetProxy = 816DF05D2FA1DD0D00869097 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		816DF07F2FA1E07B00869097 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				816DF07E2FA1E07B00869097 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		816DF0812FA1E07B00869097 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				816DF0802FA1E07B00869097 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		816DEFE52FA1DAB300869097 /* Debug */ = {
@@ -143,16 +618,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PikachuHoangDus/PikachuHoangDus.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 83RP66U2TB;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PikachuHoangDus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PikachuHoangDus;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -161,12 +640,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -175,16 +658,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PikachuHoangDus/PikachuHoangDus.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 83RP66U2TB;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PikachuHoangDus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PikachuHoangDus;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -193,12 +680,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -323,6 +814,286 @@
 			};
 			name = Release;
 		};
+		816DF0222FA1DCD700869097 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ChoosePokemonWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChoosePokemonWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ChoosePokemonWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.ChoosePokemonWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		816DF0232FA1DCD700869097 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ChoosePokemonWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChoosePokemonWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ChoosePokemonWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.ChoosePokemonWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		816DF03E2FA1DCF200869097 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = DailyPokemonWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DailyPokemonWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DailyPokemonWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.DailyPokemonWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		816DF03F2FA1DCF200869097 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = DailyPokemonWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DailyPokemonWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DailyPokemonWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.DailyPokemonWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		816DF0612FA1DD0D00869097 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = IntentExtensionUI/IntentExtensionUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntentExtensionUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IntentExtensionUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.IntentExtensionUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		816DF0622FA1DD0D00869097 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = IntentExtensionUI/IntentExtensionUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntentExtensionUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IntentExtensionUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.IntentExtensionUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		816DF0652FA1DD0D00869097 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = IntentExtension/IntentExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntentExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IntentExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.IntentExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		816DF0662FA1DD0D00869097 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = IntentExtension/IntentExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 83RP66U2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntentExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IntentExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wizard.x.PikachuHoangDus.IntentExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -344,7 +1115,62 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		816DF0212FA1DCD700869097 /* Build configuration list for PBXNativeTarget "ChoosePokemonWidgetExtensionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816DF0222FA1DCD700869097 /* Debug */,
+				816DF0232FA1DCD700869097 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816DF03D2FA1DCF200869097 /* Build configuration list for PBXNativeTarget "DailyPokemonWidgetExtensionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816DF03E2FA1DCF200869097 /* Debug */,
+				816DF03F2FA1DCF200869097 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816DF0602FA1DD0D00869097 /* Build configuration list for PBXNativeTarget "IntentExtensionUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816DF0612FA1DD0D00869097 /* Debug */,
+				816DF0622FA1DD0D00869097 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816DF0642FA1DD0D00869097 /* Build configuration list for PBXNativeTarget "IntentExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816DF0652FA1DD0D00869097 /* Debug */,
+				816DF0662FA1DD0D00869097 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		811E0F082FA2149500E22384 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.8.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		811E0F092FA2149500E22384 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 811E0F082FA2149500E22384 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 816DEFC92FA1DAB200869097 /* Project object */;
 }
